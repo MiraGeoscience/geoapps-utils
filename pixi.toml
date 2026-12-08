@@ -1,6 +1,6 @@
 [workspace]
 name = "geoapps-utils"
-requires-pixi = "==0.84.2"
+requires-pixi = ">=0.86.0"
 channels = ["https://repo.prefix.dev/conda-forge"]
 platforms = ["win-64", "linux-64"]
 
@@ -35,7 +35,7 @@ extra-index-urls = [
 ]
 
 [feature.mira-pypi.pypi-dependencies]
-# geoh5py = ">=0.14.0b1,==0.14.*"
+# geoh5py = ">=0.14.0rc1,==0.14.*"
 geoh5py = { git = "https://github.com/MiraGeoscience/geoh5py.git", rev = "release/ga-4.9" }
 
 [environments]
@@ -46,6 +46,10 @@ py314 = { features = ["py314", "mira-pypi", "conda-rt", "test", "lint"], solve-g
 runtime = { features = ["py312", "mira-pypi", "conda-rt"], solve-group = "py312" }
 runtime-py313 = { features = ["py313", "mira-pypi", "conda-rt"], solve-group = "py313" }
 runtime-py314 = { features = ["py314", "mira-pypi", "conda-rt"], solve-group = "py314" }
+
+[constraints]
+# Conda security floors
+python = ">=3.12.16,<3.13|>=3.13.18,<3.14|>=3.14.10"  # CVE-2026-115557
 
 [feature.py312.dependencies]
 python = "3.12.*"
