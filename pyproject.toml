@@ -48,22 +48,6 @@ homepage = "https://www.mirageoscience.com/mining-industry-software/python-integ
 repository = "https://github.com/MiraGeoscience/geoapps-utils"
 #documentation = "https://mirageoscience-geoapps-utils.readthedocs-hosted.com/"
 
-[dependency-groups]
-dev = [
-    { include-group = "test" },
-    { include-group = "lint" },
-    "Pygments",
-]
-test = [
-    "packaging",
-    "pytest",
-    "pytest-cov",
-    "pyyaml",
-]
-lint = [
-    "pylint>=4.0.9,==4.*",
-]
-
 [tool.poetry]
 requires-poetry = '>=2.3.0,<3.0'
 
