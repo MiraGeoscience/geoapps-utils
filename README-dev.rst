@@ -41,9 +41,9 @@ Install and test
 
 The shared lock covers Windows and Linux with multiple Python versions::
 
-    pixi install --locked -e py312
-    pixi run --frozen -e py312 install
-    pixi run --frozen -e py312 test
+    pixi install -e py312
+    pixi run -e py312 install
+    pixi run -e py312 test
 
 The ``install`` task installs this checkout in editable mode without changing
 locked dependencies, then checks package compatibility.
