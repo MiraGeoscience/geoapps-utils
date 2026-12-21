@@ -30,7 +30,7 @@ from geoapps_utils.utils.importing import GeoAppsError
 from geoapps_utils.utils.logger import get_logger
 
 
-logger = get_logger(name=__name__, level_name=False, add_name=False)
+logger = get_logger(name=__name__, level_name=False, add_name=False, propagate=False)
 
 
 def input_file_deprecation_warning(input_file: InputFile) -> UIJson:
