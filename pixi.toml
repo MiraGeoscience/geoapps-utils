@@ -36,7 +36,7 @@ extra-index-urls = [
 
 [feature.mira-pypi.pypi-dependencies]
 # geoh5py = ">=0.14.0rc1,==0.14.*"
-geoh5py = { git = "https://github.com/MiraGeoscience/geoh5py.git", rev = "release/ga-4.9" }
+geoh5py = { git = "https://github.com/MiraGeoscience/geoh5py.git", rev = "main" }
 
 [environments]
 default = { features = ["py312", "mira-pypi", "conda-rt", "test", "lint", "dev"], solve-group = "py312" }
